@@ -1,4 +1,4 @@
-# Madam Moiselle-inspired perfume recipe
+# madam-moiselle-perfume-20261209
 
 A 280-character DIY inspired-by recipe: citrus top, Turkish rose heart,
 patchouli-musk base, with drop proportions, maceration and safety notes.
